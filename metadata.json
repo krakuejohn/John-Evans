@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SMC Chart Analyst",
+  "description": "An AI-powered tool for financial market analysts using Smart Money Concepts (SMC). Upload a trading chart screenshot to receive an in-depth analysis of market structure, liquidity, order blocks, and a potential high-probability trading strategy.",
+  "requestFramePermissions": []
+}
